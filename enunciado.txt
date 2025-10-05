@@ -1,0 +1,6 @@
+Problematica
+DER
+listado de tablas con tipo datos, pk, fk, si hay null
+script:
+minino 5 tablas con creacion schema, base, tablas
+con la creacion de las FK con alter table y references
